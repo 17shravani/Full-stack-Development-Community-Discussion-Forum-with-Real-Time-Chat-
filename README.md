@@ -1,8 +1,7 @@
 # 🪐 PulseNet: Real-Time Community Discussion Forum
-<img width="1024" height="1024" alt="P5 output2" src="https://github.com/user-attachments/assets/55f5dfbb-69c4-4eda-ad93-5f3246f6b0a3" />
 
 PulseNet is a production-grade, highly responsive, full-stack community collaboration ecosystem that combines persistent forum threads (posts, recursive comments, tags, upvoting/downvoting) with sub-second, real-time workspace rooms (DMs, active presence tracking, typing notifications) powered by Node.js, Express, MongoDB, and WebSockets (Socket.io).
-
+<img width="1024" height="1024" alt="P5 output2" src="https://github.com/user-attachments/assets/55f5dfbb-69c4-4eda-ad93-5f3246f6b0a3" />
 ---
 
 ## 1. Project Explanation
